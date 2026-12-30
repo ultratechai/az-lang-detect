@@ -1,0 +1,27 @@
+{
+  "name": "az-lang-detect",
+  "version": "0.1.0",
+  "description": "Tiny dependency-free language guesser for short chat messages: Azerbaijani (also typed without ə/ğ/ı), Turkish, Russian, Ukrainian, Kazakh, Uzbek, Georgian, English, Portuguese, Spanish, French, German, Italian.",
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "files": ["index.cjs", "index.mjs", "index.d.ts", "LICENSE", "README.md"],
+  "scripts": {
+    "test": "node --test",
+    "accuracy": "node test/accuracy.mjs"
+  },
+  "keywords": ["language-detection", "azerbaijani", "turkish", "chatbot", "whatsapp", "short-text", "uzbek", "georgian", "kazakh", "i18n"],
+  "author": "UltraTechAI OÜ",
+  "license": "MIT",
+  "homepage": "https://github.com/ultratechai/az-lang-detect#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/ultratechai/az-lang-detect.git" },
+  "engines": { "node": ">=18" },
+  "sideEffects": false
+}
